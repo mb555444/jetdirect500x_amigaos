@@ -1,0 +1,18 @@
+# Build outputs
+build/
+*.o
+*.elf
+*.bin
+__pycache__/
+*.pyc
+
+# User-supplied ROMs, disks, RTB, and firmware images (never commit)
+amiga/roms/
+*.rom
+*.ROM
+*.adf
+*.ADF
+*.dld
+*.DLD
+*.RTB
+*.rtb
